@@ -1,0 +1,79 @@
+{
+  "experience_tier": "Fresher / College Student",
+  "role": "Data Analyst",
+  "interview_questions": [
+    {
+      "id": "interview_1",
+      "title": "SQL joins",
+      "question": "Compare INNER, LEFT, RIGHT and FULL JOIN and their NULL behaviour.",
+      "interviewer_expectations": "Which rows are retained and where NULLs appear."
+    },
+    {
+      "id": "interview_2",
+      "title": "WHERE vs HAVING",
+      "question": "Explain when each clause filters data.",
+      "interviewer_expectations": "Rows before grouping vs aggregated groups."
+    },
+    {
+      "id": "interview_3",
+      "title": "Mean vs median",
+      "question": "When is median more useful than mean?",
+      "interviewer_expectations": "Outliers and skewed distributions."
+    },
+    {
+      "id": "interview_4",
+      "title": "Correlation vs causation",
+      "question": "Why does correlation not prove causation?",
+      "interviewer_expectations": "Confounders and spurious relationships."
+    },
+    {
+      "id": "interview_5",
+      "title": "NULL handling",
+      "question": "How do SQL and Pandas handle missing values?",
+      "interviewer_expectations": "COUNT(col) vs COUNT(*), aggregate NULL behaviour."
+    },
+    {
+      "id": "interview_6",
+      "title": "Primary vs foreign key",
+      "question": "Explain their roles in relational databases.",
+      "interviewer_expectations": "Uniqueness and referential integrity."
+    },
+    {
+      "id": "interview_7",
+      "title": "Pivot tables and lookups",
+      "question": "Explain pivot tables and XLOOKUP/VLOOKUP.",
+      "interviewer_expectations": "Summarisation, lookup keys and exact matching."
+    },
+    {
+      "id": "interview_8",
+      "title": "Data cleaning",
+      "question": "Describe a practical data-cleaning checklist.",
+      "interviewer_expectations": "Duplicates, missing values, formats and impossible values."
+    },
+    {
+      "id": "interview_9",
+      "title": "Chart selection",
+      "question": "When would you use bar, line and scatter charts?",
+      "interviewer_expectations": "Match visualisation to categories, trends and relationships."
+    },
+    {
+      "id": "interview_10",
+      "title": "Report validation",
+      "question": "How do you validate a report before sharing it?",
+      "interviewer_expectations": "Reconcile totals and row counts to source data."
+    }
+  ],
+  "coding_question": {
+    "id": "coding",
+    "title": "Top 3 customers by completed spend",
+    "question": "Given orders(order_id, customer_id, amount, status), write SQL to return the top 3 customers by total completed spend.",
+    "evaluation_criteria": "Filter completed orders, group by customer, sum amount, order descending, limit 3."
+  },
+  "debugging_question": {
+    "id": "debug",
+    "title": "Duplicate revenue / currency parsing",
+    "question": "Fix inflated SUM(amount) after a one-to-many join, or fix a Pandas groupby mean when currency values are strings such as \"$1,200\".",
+    "evaluation_criteria": "Pre-aggregate before joining / deduplicate grain; clean currency strings and convert to numeric."
+  },
+  "grading_note": "Free-text answers are stored for review; automatic proficiency grading is not enabled in this prototype."
+}

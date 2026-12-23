@@ -1,0 +1,2 @@
+import { useAuth } from '../context/AuthContext'
+export default function Account(){const {user}=useAuth();return <><div className="page-title-row"><div><p className="eyebrow">PROFILE SETTINGS</p><h1>Account</h1><p className="muted">Your CareerIQ account information.</p></div></div><section className="form-card"><div className="profile-avatar">{user?.name?.[0]?.toUpperCase()}</div><h2>{user?.name}</h2><p className="muted">{user?.email}</p><div className="notice">Profile editing and account deletion can be added as a separate secured workflow.</div></section></>}

@@ -1,0 +1,79 @@
+{
+  "experience_tier": "Fresher / College Student",
+  "role": "Frontend Developer",
+  "interview_questions": [
+    {
+      "id": "interview_1",
+      "title": "CSS box model",
+      "question": "Explain content, padding, border and margin, including border-box.",
+      "interviewer_expectations": "Correct box model and box-sizing."
+    },
+    {
+      "id": "interview_2",
+      "title": "Flexbox vs Grid",
+      "question": "When would you use Flexbox and when Grid?",
+      "interviewer_expectations": "One-dimensional vs two-dimensional layout."
+    },
+    {
+      "id": "interview_3",
+      "title": "var, let and const",
+      "question": "Explain scope, hoisting and temporal dead zone.",
+      "interviewer_expectations": "Function/block scope and declaration behaviour."
+    },
+    {
+      "id": "interview_4",
+      "title": "== vs ===",
+      "question": "Explain type coercion and strict comparison.",
+      "interviewer_expectations": "Equality with and without coercion."
+    },
+    {
+      "id": "interview_5",
+      "title": "Event bubbling and delegation",
+      "question": "Explain event propagation and delegation.",
+      "interviewer_expectations": "Bubbling and parent-level listener."
+    },
+    {
+      "id": "interview_6",
+      "title": "Semantic HTML and accessibility",
+      "question": "Why use buttons, labels, alt text and keyboard focus?",
+      "interviewer_expectations": "Semantics, accessible names and keyboard navigation."
+    },
+    {
+      "id": "interview_7",
+      "title": "Promises and async/await",
+      "question": "Explain resolve, reject and error handling.",
+      "interviewer_expectations": "Asynchronous flow and try/catch."
+    },
+    {
+      "id": "interview_8",
+      "title": "React props vs state",
+      "question": "How do props and state differ?",
+      "interviewer_expectations": "Immutable parent inputs vs component state and re-render."
+    },
+    {
+      "id": "interview_9",
+      "title": "React list keys",
+      "question": "Why are stable keys important when rendering lists?",
+      "interviewer_expectations": "Stable identity and reconciliation."
+    },
+    {
+      "id": "interview_10",
+      "title": "HTTP and CORS",
+      "question": "Explain common status codes and why CORS exists.",
+      "interviewer_expectations": "HTTP response classes and browser cross-origin policy."
+    }
+  ],
+  "coding_question": {
+    "id": "coding",
+    "title": "Flatten nested array",
+    "question": "Flatten a nested array by one level (or recursively) without mutating the original.",
+    "evaluation_criteria": "Correct traversal/flat usage and no mutation."
+  },
+  "debugging_question": {
+    "id": "debug",
+    "title": "React stale state",
+    "question": "Fix a counter that calls setCount(count + 1) three times but increases only once.",
+    "evaluation_criteria": "Use functional updates: setCount(c => c + 1)."
+  },
+  "grading_note": "Free-text answers are stored for review; automatic proficiency grading is not enabled in this prototype."
+}

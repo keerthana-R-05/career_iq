@@ -1,0 +1,79 @@
+{
+  "experience_tier": "Fresher / College Student",
+  "role": "Qa Automation Engineer",
+  "interview_questions": [
+    {
+      "id": "interview_1",
+      "title": "Manual vs automation testing",
+      "question": "When is manual testing preferable and when is automation useful?",
+      "interviewer_expectations": "Repeatable regression vs exploratory and UX judgement."
+    },
+    {
+      "id": "interview_2",
+      "title": "Severity vs priority",
+      "question": "Explain the difference with examples.",
+      "interviewer_expectations": "Technical impact vs business urgency."
+    },
+    {
+      "id": "interview_3",
+      "title": "Bug report essentials",
+      "question": "What should a good defect report contain?",
+      "interviewer_expectations": "Reproduction steps, expected/actual, environment and evidence."
+    },
+    {
+      "id": "interview_4",
+      "title": "Test Pyramid",
+      "question": "Explain the test pyramid.",
+      "interviewer_expectations": "Many unit/API tests, fewer UI end-to-end tests."
+    },
+    {
+      "id": "interview_5",
+      "title": "Smoke, sanity and regression",
+      "question": "Differentiate these testing types.",
+      "interviewer_expectations": "Build health, focused change check and broad regression."
+    },
+    {
+      "id": "interview_6",
+      "title": "Test locators",
+      "question": "Compare id, data-testid, role and XPath.",
+      "interviewer_expectations": "Prefer stable semantic/test attributes."
+    },
+    {
+      "id": "interview_7",
+      "title": "Wait strategies",
+      "question": "Compare implicit and explicit waits.",
+      "interviewer_expectations": "Synchronisation and avoiding fixed sleeps."
+    },
+    {
+      "id": "interview_8",
+      "title": "HTTP status codes",
+      "question": "Which status codes matter in API testing?",
+      "interviewer_expectations": "200/201, 400, 401/403, 404, 409 and 500."
+    },
+    {
+      "id": "interview_9",
+      "title": "Positive and negative testing",
+      "question": "Give examples of positive, negative and boundary tests.",
+      "interviewer_expectations": "Happy path, invalid inputs, boundaries and access control."
+    },
+    {
+      "id": "interview_10",
+      "title": "Version control for QA",
+      "question": "How should QA engineers use Git and pull requests?",
+      "interviewer_expectations": "Branches, reviews and avoiding secrets/test data in Git."
+    }
+  ],
+  "coding_question": {
+    "id": "coding",
+    "title": "Validate active users in JSON",
+    "question": "Write a function or test assertion verifying every active user has a non-empty email and a unique id.",
+    "evaluation_criteria": "Filter active users; validate email; check uniqueness of IDs."
+  },
+  "debugging_question": {
+    "id": "debug",
+    "title": "Flaky login/checkout test",
+    "question": "Fix a test that checks the dashboard immediately after click or reuses a hardcoded email causing 409 Conflict.",
+    "evaluation_criteria": "Wait for expected UI/network state; generate unique test data and clean up."
+  },
+  "grading_note": "Free-text answers are stored for review; automatic proficiency grading is not enabled in this prototype."
+}

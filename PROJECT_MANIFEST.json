@@ -1,0 +1,13 @@
+{
+  "project": "CareerIQ",
+  "generated_files": 62,
+  "frontend": "React + Vite modular SPA",
+  "backend": "FastAPI + SQLAlchemy",
+  "database": "SQLite default; PostgreSQL via DATABASE_URL",
+  "notes": [
+    "Sample job/course catalogue is explicitly demo data",
+    "Language assessment records written responses but does not certify proficiency",
+    "Assessment question bank is starter content and should be expanded and validated",
+    "External LLM, live job API and isolated coding runner require configuration/integration"
+  ]
+}

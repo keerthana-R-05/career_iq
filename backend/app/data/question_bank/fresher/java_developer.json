@@ -1,0 +1,79 @@
+{
+  "experience_tier": "Fresher / College Student",
+  "role": "Java Developer",
+  "interview_questions": [
+    {
+      "id": "interview_1",
+      "title": "== vs .equals() and hashCode()",
+      "question": "Explain reference equality, value equality and the hashCode contract.",
+      "interviewer_expectations": "Reference vs value; equal objects must have equal hash codes."
+    },
+    {
+      "id": "interview_2",
+      "title": "OOP pillars",
+      "question": "Compare abstract classes and interfaces.",
+      "interviewer_expectations": "Encapsulation, inheritance, polymorphism, abstraction; state and default methods."
+    },
+    {
+      "id": "interview_3",
+      "title": "Primitives vs wrappers",
+      "question": "Explain autoboxing and possible null-unboxing errors.",
+      "interviewer_expectations": "Primitive values vs wrapper objects; NullPointerException risk."
+    },
+    {
+      "id": "interview_4",
+      "title": "ArrayList, LinkedList and HashMap",
+      "question": "Compare their underlying structures and typical use cases.",
+      "interviewer_expectations": "Dynamic array, linked nodes, hashing and collisions."
+    },
+    {
+      "id": "interview_5",
+      "title": "Checked vs unchecked exceptions",
+      "question": "Explain the difference and try-with-resources.",
+      "interviewer_expectations": "Compile-time handling vs runtime exceptions; resource closure."
+    },
+    {
+      "id": "interview_6",
+      "title": "final, finally and finalize",
+      "question": "Explain how these three differ.",
+      "interviewer_expectations": "final modifier; finally block; finalize deprecated and not reliable."
+    },
+    {
+      "id": "interview_7",
+      "title": "Access modifiers",
+      "question": "Explain private, default, protected and public.",
+      "interviewer_expectations": "Visibility within class, package, subclass and everywhere."
+    },
+    {
+      "id": "interview_8",
+      "title": "Overloading vs overriding",
+      "question": "Explain compile-time and runtime polymorphism.",
+      "interviewer_expectations": "Different parameter lists vs inherited method implementation."
+    },
+    {
+      "id": "interview_9",
+      "title": "String immutability and StringBuilder",
+      "question": "Why use StringBuilder for repeated concatenation?",
+      "interviewer_expectations": "Immutable strings; avoid repeated intermediate objects."
+    },
+    {
+      "id": "interview_10",
+      "title": "Thread vs process",
+      "question": "Compare a process, thread and Runnable.",
+      "interviewer_expectations": "Address-space isolation vs shared process memory; task execution."
+    }
+  ],
+  "coding_question": {
+    "id": "coding",
+    "title": "Balanced brackets",
+    "question": "Check whether a string containing (), {} and [] is balanced using a stack.",
+    "evaluation_criteria": "Push opening brackets; match and pop closing brackets; stack must end empty."
+  },
+  "debugging_question": {
+    "id": "debug",
+    "title": "String and Integer comparison bug",
+    "question": "Fix a String comparison / NullPointerException or Integer comparison bug using equals or Objects.equals.",
+    "evaluation_criteria": "Use value equality; null-safe comparison; do not use == for wrapper values."
+  },
+  "grading_note": "Free-text answers are stored for review; automatic proficiency grading is not enabled in this prototype."
+}

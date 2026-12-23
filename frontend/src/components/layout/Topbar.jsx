@@ -1,0 +1,3 @@
+import { Bell, Search } from 'lucide-react'
+import { useAuth } from '../../context/AuthContext'
+export default function Topbar(){const {user,logout}=useAuth();return <header className="topbar"><div className="searchbox"><Search size={17}/><span>Search your career workspace</span></div><div className="top-actions"><button className="icon-btn" aria-label="Notifications"><Bell size={18}/></button><div className="user-chip"><div className="avatar">{user?.name?.[0]?.toUpperCase()||'U'}</div><span>{user?.name||'Candidate'}</span></div><button className="text-btn" onClick={logout}>Sign out</button></div></header>}

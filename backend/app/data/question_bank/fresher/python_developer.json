@@ -1,0 +1,79 @@
+{
+  "experience_tier": "Fresher / College Student",
+  "role": "Python Developer",
+  "interview_questions": [
+    {
+      "id": "interview_1",
+      "title": "List vs tuple vs set vs dict",
+      "question": "Explain mutability, ordering, uniqueness and lookup trade-offs.",
+      "interviewer_expectations": "Mutability, ordering, uniqueness, average lookup complexity."
+    },
+    {
+      "id": "interview_2",
+      "title": "is vs ==",
+      "question": "Explain object identity versus value equality.",
+      "interviewer_expectations": "Identity versus equality; avoid relying on interning."
+    },
+    {
+      "id": "interview_3",
+      "title": "Mutable default arguments",
+      "question": "Why is def f(x=[]) risky, and how do you fix it?",
+      "interviewer_expectations": "Default evaluated once; use None and initialise inside."
+    },
+    {
+      "id": "interview_4",
+      "title": "Shallow vs deep copy",
+      "question": "Explain shared nested references and copy.copy vs copy.deepcopy.",
+      "interviewer_expectations": "Nested references, shallow copy, recursive deep copy."
+    },
+    {
+      "id": "interview_5",
+      "title": "*args and **kwargs",
+      "question": "Explain variable positional and keyword arguments.",
+      "interviewer_expectations": "Positional tuple, keyword dictionary, forwarding."
+    },
+    {
+      "id": "interview_6",
+      "title": "List comprehensions vs generators",
+      "question": "Compare readability, evaluation and memory use.",
+      "interviewer_expectations": "Eager list versus lazy generator and memory efficiency."
+    },
+    {
+      "id": "interview_7",
+      "title": "Exception handling",
+      "question": "Explain try, except, else and finally.",
+      "interviewer_expectations": "Narrow exception handling, cleanup, avoid bare except."
+    },
+    {
+      "id": "interview_8",
+      "title": "OOP basics",
+      "question": "Explain __init__, self, inheritance and class attributes.",
+      "interviewer_expectations": "Instance, constructor, inheritance, class vs instance attributes."
+    },
+    {
+      "id": "interview_9",
+      "title": "Modules, packages and virtual environments",
+      "question": "Why do Python projects use packages and virtual environments?",
+      "interviewer_expectations": "Imports, dependency isolation, reproducible environments."
+    },
+    {
+      "id": "interview_10",
+      "title": "Python and SQL",
+      "question": "How should Python interact safely with a SQL database?",
+      "interviewer_expectations": "Parameterized queries, SQL injection prevention, INNER vs LEFT JOIN."
+    }
+  ],
+  "coding_question": {
+    "id": "coding",
+    "title": "Two Sum",
+    "question": "Given a list of integers and a target, return the indices of two numbers that add to the target in O(n) time using a dictionary.",
+    "evaluation_criteria": "Use a dictionary of previously seen values and indices; handle no solution clearly."
+  },
+  "debugging_question": {
+    "id": "debug",
+    "title": "Duplicate removal bug",
+    "question": "Find and fix the bug in code that removes duplicates while iterating: for x in nums: if nums.count(x) > 1: nums.remove(x).",
+    "evaluation_criteria": "Explain that mutating a list during iteration can skip elements; build a new list or use a seen set."
+  },
+  "grading_note": "Free-text answers are stored for review; automatic proficiency grading is not enabled in this prototype."
+}
